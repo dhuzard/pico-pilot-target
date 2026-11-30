@@ -1,2 +1,2 @@
 def clamp_count(value: int) -> int:
-    return value
+    return max(0, value)
