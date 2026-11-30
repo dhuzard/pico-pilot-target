@@ -1,2 +1,2 @@
 def normalize_label(text: str) -> str:
-    return text
+    return text.strip().lower()
