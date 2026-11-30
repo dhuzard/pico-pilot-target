@@ -1,0 +1,26 @@
+# Explicit opt-in for this disposable repository only.
+profile: guarded
+pr_granularity: task
+issue_reference: refs
+permissions:
+  create_backlog_items: false
+  create_github_issues: false
+  create_worktrees: true
+  commit: true
+  push_branch: true
+  create_pr: true
+  comment_on_issue: true
+  comment_on_pr: true
+  mark_pr_ready: true
+  merge:
+    enabled: true
+    max_failure_cost: low
+    require_ci: true
+    require_review_if_policy_demands: true
+  deploy: false
+limits:
+  parallel_tasks: 2
+  open_prs: 1
+  nested_agents_per_task: 2
+  repair_attempts: 1
+  replans: 2

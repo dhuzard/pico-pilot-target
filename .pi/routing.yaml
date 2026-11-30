@@ -1,0 +1,14 @@
+project:
+  name: PICO disposable batch pilot
+  domain: synthetic Python utilities
+critical_invariants:
+  - No external dependencies or production data.
+architecture_constraints: []
+terminology: {}
+validation:
+  commands:
+    - python3 -m unittest discover -s tests -v
+risk_overrides: {}
+path_floors: []
+protected_areas: []
+notes: []
